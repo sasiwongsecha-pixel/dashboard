@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Nephrology Literature Update",
-    "generated_at": "2026-11-16",
-    "window": "New to PubMed 2026-11-09 to 2026-11-16",
+    "generated_at": "2026-11-30",
+    "window": "New to PubMed 2026-11-23 to 2026-11-30",
     "query": "Clinical nephrology — RCTs, systematic reviews & meta-analyses (humans, English)",
     "source": "PubMed (NLM) abstracts; summaries and appraisals generated automatically from those abstracts. Each entry links to its PubMed record and DOI.",
     "count": 6,
@@ -11,201 +11,196 @@
   },
   "articles": [
     {
-      "pmid": "43026212",
-      "doi": "10.1038/s41467-026-78584-9",
-      "journal": "Nat Commun",
+      "pmid": "43074690",
+      "doi": "10.1080/0886022X.2026.2763887",
+      "journal": "Ren Fail",
+      "date": "2026-11-24",
+      "authors": "Radimaher F, Ghafourifard M, Maghalian M",
+      "title": "Digital health interventions for hospitalization, serum albumin, and peritonitis in patients undergoing peritoneal dialysis: a systematic review and meta-analysis.",
+      "study_type": "Systematic review and meta-analysis",
+      "topic": "Peritoneal Dialysis",
+      "summary": "Meta-analysis of 18 studies (9 RCTs, 9 NRSIs; 16,929 patients) evaluating digital health in PD. NRSIs associated digital health with reduced all-cause hospitalization (IRR 0.73, 95% CI 0.58-0.92), but randomized evidence was very uncertain (HR 0.74, 95% CI 0.37-1.50). Effects on peritonitis (RCT IRR 0.67, 95% CI 0.38-1.18), technique failure (RCT OR 1.07, 95% CI 0.37-3.08; NRSI OR 0.69, 95% CI 0.52-0.92), and serum albumin (RCT MD 0.34 g/dL, 95% CI -0.02 to 0.70) were of low or very low certainty.",
+      "pico": {
+        "population": "Patients undergoing peritoneal dialysis (18 studies, 16,929 participants)",
+        "intervention": "Digital health interventions",
+        "comparison": "Standard PD care or concurrent controls",
+        "outcome": "All-cause hospitalization, peritonitis, technique failure, serum albumin, hemoglobin, burden of kidney disease"
+      },
+      "inclusion": [
+        "Randomized controlled trials (RCTs) and non-randomized studies of interventions (NRSIs) with concurrent comparators evaluating digital health interventions in PD care"
+      ],
+      "exclusion": [
+        "not specified"
+      ],
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43074690/",
+        "doi": "https://doi.org/10.1080/0886022X.2026.2763887"
+      },
+      "appraisal": {
+        "bottom_line": "Digital health interventions were associated with lower all-cause hospitalization in non-randomized studies (IRR 0.73, 95% CI 0.58-0.92), but randomized trial evidence was very uncertain (HR 0.74, 95% CI 0.37-1.50) and demonstrated no clear reduction in technique failure (OR 1.07, 95% CI 0.37-3.08), peritonitis (IRR 0.67, 95% CI 0.38-1.18), or serum albumin (MD 0.34 g/dL, 95% CI -0.02 to 0.70).",
+        "relevance": " remote monitoring and digital tools are rapidly adopted in home dialysis management, but quantitative proof of true clinical efficacy remains low or very uncertain.",
+        "caveat": "Low overall certainty of evidence driven by significant discordance between observational studies and RCTs, as well as a small number of underpowered trials for key hard outcomes."
+      }
+    },
+    {
+      "pmid": "43079159",
+      "doi": "10.1007/s11701-026-04207-6",
+      "journal": "J Robot Surg",
+      "date": "2026-11-25",
+      "authors": "Drobot RB, Jobczyk MW, Skorupka JJ, Antoniewicz AA",
+      "title": "Robot-assisted kidney autotransplantation across indications and platforms: a systematic review and sparse-event meta-analysis.",
+      "study_type": "Systematic review and meta-analysis",
+      "topic": "Kidney Autotransplantation",
+      "summary": "Systematic review and meta-analysis of robot-assisted kidney autotransplantation (RAKAT) analyzing 5 primary series (125 patients). Pooled proportions were 33.1% (95% CI 18.6-49.0%) for any postoperative complication, 11.2% (95% CI 5.5-21.1%) for major complications, 3.2% (95% CI 0.8-7.3%) for graft nonfunction or loss, and 1.2% (95% CI <0.1-5.0%) for conversion to open surgery.",
+      "pico": {
+        "population": "Patients undergoing robot-assisted kidney autotransplantation (5 series, 125 patients)",
+        "intervention": "Robot-assisted kidney autotransplantation (robotic nephrectomy or robotic implantation)",
+        "comparison": "not specified",
+        "outcome": "Postoperative complications, major complications, graft nonfunction or loss, open conversion, mortality, symptom relief"
+      },
+      "inclusion": [
+        "Primary human reports with robotic nephrectomy or implantation",
+        "Series with at least 5 procedures and no identified patient overlap"
+      ],
+      "exclusion": [
+        "not specified"
+      ],
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43079159/",
+        "doi": "https://doi.org/10.1007/s11701-026-04207-6"
+      },
+      "appraisal": {
+        "bottom_line": "Robot-assisted kidney autotransplantation is technically feasible with a pooled major complication rate of 11.2% (95% CI 5.5-21.1%) and graft failure rate of 3.2% (95% CI 0.8-7.3%), but evidence certainty is very low and clinical efficacy/symptom relief remain unproven.",
+        "relevance": "Provides baseline surgical safety and graft survival metrics for nephrologists and transplant surgeons considering robotic autotransplantation for complex renovascular or severe pain syndromes.",
+        "caveat": "Synthesis is restricted to small, non-comparative case series with high risk of selection/publication bias, incomplete mortality reporting, post-hoc synthesis modifications, and lack of direct comparison to standard open autotransplantation."
+      }
+    },
+    {
+      "pmid": "43092976",
+      "doi": "10.3390/nu18223859",
+      "journal": "Nutrients",
+      "date": "2026-11-19",
+      "authors": "Wang L, Qin W, Li J, Hong H, Li X",
+      "title": "Effect of Perioperative Glutamine Supplementation on Acute Kidney Injury in Infants Undergoing Elective Cardiac Surgery: A Randomized Controlled Trial.",
+      "study_type": "Randomized controlled trial",
+      "topic": "Pediatric AKI",
+      "summary": "Single-center RCT of 94 infants (<3 years) undergoing cardiac surgery with cardiopulmonary bypass assigned to perioperative IV alanyl-glutamine (0.4 g/kg/day, n=47) or 0.9% saline placebo (n=47) for 4 days. KDIGO AKI incidence was significantly lower in the glutamine group (14.9% vs 40.4%, p=0.010). Secondary outcomes showed lower peritoneal dialysis requirement (0% vs 12.8%, p=0.026), reduced diuretic use (6.4% vs 23.4%, p=0.040), and lower NGAL levels at 24, 48, and 72 h (p<0.050), with no differences in ICU or hospital stay.",
+      "pico": {
+        "population": "Infants and young children younger than 3 years undergoing elective cardiac surgery with cardiopulmonary bypass (n=94)",
+        "intervention": "Intravenous alanyl-glutamine (0.4 g/kg/day) starting at induction through postoperative day 3 (n=47)",
+        "comparison": "0.9% saline placebo (n=47)",
+        "outcome": "Incidence of KDIGO-defined AKI within 72 h postoperatively (primary); PD requirement, diuretic use, NGAL, SCr, cystatin C, procalcitonin, ICU and hospital length of stay (secondary)"
+      },
+      "inclusion": [
+        "Infants and young children younger than 3 years undergoing elective cardiac surgery with cardiopulmonary bypass"
+      ],
+      "exclusion": [
+        "not specified"
+      ],
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43092976/",
+        "doi": "https://doi.org/10.3390/nu18223859"
+      },
+      "appraisal": {
+        "bottom_line": "Perioperative IV alanyl-glutamine significantly reduced KDIGO AKI incidence (14.9% vs 40.4%, p=0.010), peritoneal dialysis requirement (0% vs 12.8%, p=0.026), and diuretic use (6.4% vs 23.4%, p=0.040) in infants undergoing cardiac surgery.",
+        "relevance": "Identifies a potential low-risk perioperative nutritional intervention to mitigate cardiac surgery-associated AKI and renal replacement therapy in vulnerable pediatric patients.",
+        "caveat": "Single-center design with a modest sample size (n=94); findings are exploratory and require validation in adequately powered multicenter trials before clinical adoption."
+      }
+    },
+    {
+      "pmid": "43105092",
+      "doi": "10.3389/fimmu.2026.1875808",
+      "journal": "Front Immunol",
       "date": "2026-11-13",
-      "authors": "Small C, Kumar D, Abbas A, Sánchez Fructuoso A, Yamanaga S et al.",
-      "title": "AS01E-adjuvanted RSV pre-F protein vaccine in adults with lung or kidney transplant: a phase 2b randomized trial.",
-      "study_type": "Randomized controlled trial",
-      "topic": "Transplantation",
-      "summary": "Phase 2b open-label randomized trial evaluating the immunogenicity and safety of AS01E-adjuvanted RSVPreF3 vaccine in kidney or lung transplant recipients receiving one (n=131) or two doses (n=130) versus non-immunocompromised controls ≥50 years (n=125). A second dose increased RSV-A and RSV-B neutralizing antibody titers (mean geometric increases 1.34 and 1.26), with responses sustained over 12 months.",
-      "pico": {
-        "population": "Kidney or lung transplant recipients aged ≥18 years (and non-immunocompromised controls aged ≥50 years).",
-        "intervention": "Two doses of AS01E-adjuvanted RSVPreF3 vaccine 30-60 days apart (or single dose).",
-        "comparison": "Single dose of AS01E-adjuvanted RSVPreF3 vaccine in transplant recipients, or single dose in non-immunocompromised controls.",
-        "outcome": "Primary: Mean geometric increase in RSV-A and RSV-B neutralizing titers 1 month post-dose 2 relative to dose 1 in transplant recipients. Secondary: Safety and immunogenicity compared with controls."
-      },
-      "inclusion": [
-        "Kidney or lung transplant recipients aged ≥18 years",
-        "Non-immunocompromised controls aged ≥50 years"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43026212/",
-        "doi": "https://doi.org/10.1038/s41467-026-78584-9"
-      },
-      "appraisal": {
-        "bottom_line": "A two-dose regimen of AS01E-adjuvanted RSVPreF3 vaccine in kidney and lung transplant recipients increased neutralizing antibody titers against RSV-A (mean geometric increase 1.34, 95% CI 1.20-1.48) and RSV-B (mean geometric increase 1.26, 95% CI 1.14-1.40) post-second dose, with humoral and cellular responses persisting for 12 months and an acceptable safety profile.",
-        "relevance": "Solid organ transplant recipients are at high risk for severe RSV complications; these data show that a two-dose strategy induces better immunogenicity than a single dose, particularly in patients on mycophenolate.",
-        "caveat": "Open-label phase 2b trial evaluated surrogate immunogenicity metrics (neutralizing antibody titers and CD4+ T-cell counts) rather than clinical efficacy endpoints such as laboratory-confirmed RSV infection or hospitalizations."
-      }
-    },
-    {
-      "pmid": "43015282",
-      "doi": "10.1038/s41467-026-78377-0",
-      "journal": "Nat Commun",
-      "date": "2026-10-14",
-      "authors": "Banerjee D, Ali M, Tumelty E, Murphy D, Warrens H et al.",
-      "title": "Rapid Renin Angiotensin Aldosterone System inhibitor optimisation in patients with chronic kidney disease and heart failure with reduced ejection fraction using potassium binder: a randomised, double-blinded, placebo-controlled trial.",
-      "study_type": "Randomized controlled trial",
-      "topic": "CKD",
-      "summary": "Double-blind, randomized, placebo-controlled trial evaluating sodium zirconium cyclosilicate (SZC) versus placebo in 112 patients with CKD stages 3-5 and HFrEF with serum potassium 5.0-5.5 mmol/L to facilitate RAASi up-titration over 14 weeks. SZC significantly increased the proportion of patients reaching target RAASi dose without hyperkalemia (56% vs 28%, ITT OR 3.16).",
-      "pico": {
-        "population": "Patients with HFrEF, CKD stages 3-5, and serum potassium 5.0-5.5 mmol/L (n=112).",
-        "intervention": "Sodium zirconium cyclosilicate (SZC).",
-        "comparison": "Placebo.",
-        "outcome": "Achieving target RAASi dose without developing hyperkalemia (serum potassium ≥5.6 mmol/L) over 14 weeks."
-      },
-      "inclusion": [
-        "HFrEF patients",
-        "CKD stages 3-5",
-        "Baseline serum potassium 5.0-5.5 mmol/L"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43015282/",
-        "doi": "https://doi.org/10.1038/s41467-026-78377-0"
-      },
-      "appraisal": {
-        "bottom_line": "Co-administration of SZC allowed more patients with CKD 3-5 and HFrEF to achieve target RAASi doses without developing hyperkalemia over 14 weeks compared with placebo (56% vs 28% in per-protocol analysis, p=0.006; ITT OR 3.16, 95% CI 1.35-7.39, p=0.008).",
-        "relevance": "Hyperkalemia is the main barrier to optimizing evidence-based RAASi therapy in patients with combined heart failure and advanced CKD; potassium binders offer a potential strategy to enable guideline-directed medical therapy.",
-        "caveat": "Small sample size (112 total randomized; 96 completed per-protocol analysis) and short duration (14 weeks) evaluating a composite surrogate endpoint of medication titration and serum potassium rather than clinical cardiovascular or renal outcomes. Funded by AstraZeneca."
-      }
-    },
-    {
-      "pmid": "43035638",
-      "doi": "10.1186/s12882-026-05232-1",
-      "journal": "BMC Nephrol",
-      "date": "2026-08-19",
-      "authors": "de Oliveira AN, Aguiar PEG, Babadopoulos YD, Alves MVS, da Cruz Júnior JL et al.",
-      "title": "Diagnostic accuracy and prognostic value of urinary soluble CD163 in lupus nephritis: a systematic review and diagnostic meta-analysis : Urinary sCD163 for active lupus nephritis.",
+      "authors": "Yuan L, Zhang Q, Lu A, Li S, Peng C et al.",
+      "title": "Chinese patent medicines for lupus nephritis in adults: a multiple-treatment meta-analysis.",
       "study_type": "Systematic review and meta-analysis",
       "topic": "Lupus Nephritis",
-      "summary": "Systematic review and diagnostic meta-analysis of 8 studies (1,110 participants) evaluating urinary soluble CD163 (uCD163) for identifying active lupus nephritis. Pooled sensitivity was 0.89 and specificity was 0.91, with an SROC AUC of 0.93.",
+      "summary": "Network meta-analysis of 48 RCTs (3,726 adult LN patients) evaluating Chinese patent medicines (CPMs) plus standard drug treatment (SDT) versus SDT alone. In a star-shaped network, Yishenyangyinheji (YSYY)+SDT ranked 1st for complete renal remission (CRR RR 2.37, 95% CI 1.60-3.53; NNT 2.80), and Huobahuagen (HBHGP)+SDT ranked 1st for partial renal remission (PRR RR 1.60, 95% CI 1.02-2.51), though the PRR benefit lost significance after trim-and-fill adjustment (RR 0.956, 95% CI 0.858-1.065). Total Glucosides of White Paeony (TGP)+SDT ranked 1st for SLEDAI-2K reduction (SMD -3.89, 95% CI -4.93 to -2.84).",
       "pico": {
-        "population": "Patients with systemic lupus erythematosus being evaluated for active lupus nephritis (8 studies, n=1,110).",
-        "intervention": "Urinary soluble CD163 (uCD163) assay.",
-        "comparison": "Renal biopsy or standard clinical diagnostic criteria for active lupus nephritis.",
-        "outcome": "Diagnostic performance parameters: sensitivity, specificity, diagnostic odds ratio (DOR), and area under the SROC curve (AUC)."
+        "population": "Adult patients with lupus nephritis (48 RCTs, 3,726 participants)",
+        "intervention": "Chinese patent medicine (CPM) combined with standard drug treatment (SDT)",
+        "comparison": "Standard drug treatment (SDT) alone",
+        "outcome": "Complete renal remission (CRR), partial renal remission (PRR), SLEDAI-2K score, serum creatinine, 24-hour urinary protein"
       },
       "inclusion": [
-        "Studies evaluating the performance of uCD163 in detecting active lupus nephritis in patients with SLE"
+        "RCTs evaluating Chinese patent medicines combined with standard drug treatments in adult lupus nephritis patients"
       ],
       "exclusion": [
         "not specified"
       ],
       "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43035638/",
-        "doi": "https://doi.org/10.1186/s12882-026-05232-1"
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43105092/",
+        "doi": "https://doi.org/10.3389/fimmu.2026.1875808"
       },
       "appraisal": {
-        "bottom_line": "Urinary soluble CD163 demonstrated strong diagnostic accuracy for active lupus nephritis, with a pooled sensitivity of 0.89 (95% CI 0.79-0.94), pooled specificity of 0.91 (95% CI 0.81-0.96), pooled DOR of 63.37 (95% CI 14.25-281.75), and SROC AUC of 0.93.",
-        "relevance": "Noninvasive urinary biomarkers that accurately mirror active renal macrophage activation could reduce reliance on repeat kidney biopsies for monitoring lupus nephritis flares.",
-        "caveat": "High between-study heterogeneity (I² = 85%) and potential publication bias/small-study effects (Deeks' test p=0.0995); optimal diagnostic cutoffs were not standardized across studies, and overall certainty of evidence was graded as low."
+        "bottom_line": "Adjuvant Chinese patent medicines added to standard therapy improved complete renal remission rates (YSYY+SDT RR 2.37, 95% CI 1.60-3.53), but rankings between formulations rest solely on indirect comparisons in a star-shaped network, and PRR gains were sensitive to small-study publication bias.",
+        "relevance": "Provides quantitative context on herbal adjuvant regimens for lupus nephritis, aiding nephrologists in critically evaluating non-Western adjunctive therapies.",
+        "caveat": "Low to very low GRADE certainty due to small, single-center Chinese trials, lack of direct head-to-head trials between CPMs, and susceptibility of PRR outcomes to publication bias."
       }
     },
     {
-      "pmid": "43026518",
-      "doi": "10.1186/s12871-026-04148-5",
-      "journal": "BMC Anesthesiol",
-      "date": "2026-08-19",
-      "authors": "Kumar S, Loganathan S, Kajal K, Gandhi K, Sethi S et al.",
-      "title": "Comparison of the effects of normal saline versus Plasma-Lyte® on acid-base balance during living donor kidney transplantation surgery using goal-directed fluid therapy based on pulse pressure variation- a randomised controlled trial.",
-      "study_type": "Randomized controlled trial",
-      "topic": "Transplantation",
-      "summary": "Prospective, assessor-blinded randomized trial comparing intraoperative normal saline (NS, n=55) vs Plasma-Lyte (PL, n=56) using PPV-guided goal-directed fluid therapy in 111 living donor kidney transplant recipients. There was no statistically significant difference in apparent strong ion difference (SIDa) at end of surgery (adjusted difference 0.71 mmol/L), though formal equivalence was not met.",
-      "pico": {
-        "population": "Adult patients undergoing living donor kidney transplantation (n=111).",
-        "intervention": "Plasma-Lyte® (PL) titrated via PPV-guided algorithm (n=56).",
-        "comparison": "0.9% Normal Saline (NS) titrated via PPV-guided algorithm (n=55).",
-        "outcome": "Primary: Adjusted difference in apparent strong ion difference (SIDa) at end of surgery. Secondary: SIDe, SIG, pH, potassium, lactate, delayed graft function, and serum creatinine trends."
-      },
-      "inclusion": [
-        "Adult patients undergoing living donor kidney transplantation"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43026518/",
-        "doi": "https://doi.org/10.1186/s12871-026-04148-5"
-      },
-      "appraisal": {
-        "bottom_line": "When intraoperative fluid is administered via a pulse pressure variation (PPV)-guided algorithm, Normal Saline and Plasma-Lyte yielded similar acid-base outcomes at end of surgery (adjusted SIDa difference 0.71 mmol/L, 90% CI -0.90 to +2.32 mmol/L; p=0.46), though formal equivalence within ±2 mmol/L was not statistically proven.",
-        "relevance": "Hyperchloremic metabolic acidosis from normal saline is a major concern in kidney transplantation; this trial suggests that delivering moderate fluid volumes (~1.8-1.9 L) guided by dynamic hemodynamic protocols may attenuate major acid-base disparities regardless of crystalloid type.",
-        "caveat": "Failed to establish formal statistical equivalence for the primary endpoint; single-center trial with a small sample size (n=111) that was underpowered to detect clinical differences in graft function outcomes such as DGF or early graft dysfunction."
-      }
-    },
-    {
-      "pmid": "43009887",
-      "doi": "10.1186/s12889-026-28365-2",
-      "journal": "BMC Public Health",
-      "date": "2026-07-28",
-      "authors": "Tesfaw LM, Dalugoda Y, Tiong MK, Osborne NJ, Williams GM et al.",
-      "title": "Geographical disparities and temporal trends of end stage kidney disease incidence: a systematic review.",
+      "pmid": "43079319",
+      "doi": "10.1186/s12882-026-05333-x",
+      "journal": "BMC Nephrol",
+      "date": "2026-08-31",
+      "authors": "Weldebrhan D, Weldebrhan T, Berhe E",
+      "title": "Living on a lifeline: lived experiences of hemodialysis patients in sub-Saharan Africa. A systematic review and qualitative meta-synthesis.",
       "study_type": "Systematic review",
-      "topic": "Epidemiology",
-      "summary": "Systematic review of 41 original studies assessing geographic variations and temporal trends in ESKD incidence globally over two decades. ESKD incidence varied widely across countries (100 per million in Nepal to >450 per million in Taiwan) and exhibited increasing temporal trends in most regions.",
+      "topic": "Hemodialysis",
+      "summary": "Qualitative meta-synthesis of 9 studies representing 110 adult hemodialysis patients across six sub-Saharan African countries. Synthesis identified 37 themes across 5 domains: physical/functional burden, psychological challenges, socioeconomic impact (catastrophic out-of-pocket costs), health system access barriers, and coping/spiritual resilience.",
       "pico": {
-        "population": "Adults aged ≥18 years with end-stage kidney disease globally (41 studies).",
-        "intervention": "Geographical location (country, region, small areas) or time period (annual, seasonal).",
-        "comparison": "Cross-geographical and cross-temporal comparisons.",
-        "outcome": "ESKD incidence rates, geographical disparities, and temporal trends."
+        "population": "Adult hemodialysis patients aged 18 to 80 years in sub-Saharan Africa (9 studies, 110 patients across Uganda, Rwanda, Ghana, Ethiopia, Botswana, and Malawi)",
+        "intervention": "Qualitative experience of maintenance hemodialysis",
+        "comparison": "not applicable",
+        "outcome": "Lived experiences, psychological conditions, socioeconomic burden, health system access barriers, coping mechanisms"
       },
       "inclusion": [
-        "Original studies published between 01 Jan 2003 and 23 Mar 2026",
-        "Focus on ESKD incidence in adults (≥18 years)",
-        "Reporting geographical variations and/or temporal trends"
-      ],
-      "exclusion": [
-        "Non-original studies",
-        "Pediatric populations (<18 years)"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43009887/",
-        "doi": "https://doi.org/10.1186/s12889-026-28365-2"
-      },
-      "appraisal": {
-        "bottom_line": "ESKD incidence shows broad global variation ranging from 100 per million in Nepal to >450 per million in Taiwan, with significant small-area intra-country clustering and a general upward temporal trajectory globally.",
-        "relevance": "Synthesizing geographical and temporal epidemiology highlights environmental, systemic, and healthcare access factors influencing kidney disease progression, supporting targeted preventive strategies.",
-        "caveat": "Systematic review summarizing heterogeneous observational and ecological studies; identified associations (e.g., ACEi use, EPO use, paraquat exposure) represent population-level correlates rather than proven causal mechanisms."
-      }
-    },
-    {
-      "pmid": "43034909",
-      "doi": "10.1155/cdr/4232591",
-      "journal": "Cardiovasc Ther",
-      "date": "2026-01-01",
-      "authors": "Zeng CM, Liu GQ, Lin H, Cai L, Huang CZ et al.",
-      "title": "Enhanced External Counterpulsation Reduces the Risk of Early Cystatin-C Rise in STEMI Patients After Primary PCI: A Single-Center Randomized Controlled Clinical Trial.",
-      "study_type": "Randomized controlled trial",
-      "topic": "Acute Kidney Injury",
-      "summary": "Single-center randomized trial evaluating enhanced external counterpulsation (EECP) initiated within 4-12 hours post-primary PCI for up to 72 hours in 436 STEMI patients (211 EECP vs 225 control). EECP significantly reduced post-PCI cystatin-C rise (OR 0.44), but showed no significant reduction in serum creatinine-defined contrast-induced AKI (p=0.584).",
-      "pico": {
-        "population": "STEMI patients undergoing primary PCI (n=436).",
-        "intervention": "Enhanced external counterpulsation (EECP) for up to 72 hours post-PCI plus routine care (n=211).",
-        "comparison": "Routine care alone (n=225).",
-        "outcome": "Cystatin-C levels, risk of cystatin-C rise, post-PCI eGFR, serum creatinine, and SCr-defined contrast-induced AKI (CI-AKI)."
-      },
-      "inclusion": [
-        "STEMI patients undergoing primary PCI"
+        "Qualitative studies (phenomenology, grounded theory, ethnography) exploring lived experiences, psychological conditions, and needs of adult hemodialysis patients in sub-Saharan Africa"
       ],
       "exclusion": [
         "not specified"
       ],
       "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43034909/",
-        "doi": "https://doi.org/10.1155/cdr/4232591"
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43079319/",
+        "doi": "https://doi.org/10.1186/s12882-026-05333-x"
       },
       "appraisal": {
-        "bottom_line": "Adjunctive EECP therapy after primary PCI in STEMI patients reduced the risk of early cystatin-C elevation (OR 0.44, 95% CI 0.19-0.94, p=0.034), but did not significantly alter the incidence of serum creatinine-defined contrast-induced AKI (p=0.584).",
-        "relevance": "Non-pharmacological strategies to mitigate acute kidney injury after urgent cardiac catheterization are needed; however, biomarker efficacy must translate into clinical AKI endpoints.",
-        "caveat": "Single-center unblinded trial where the primary positive finding was limited to a surrogate serum biomarker (cystatin-C elevation risk), while clinical SCr-defined AKI rates were not significantly reduced."
+        "bottom_line": "Hemodialysis in sub-Saharan Africa creates severe physical, psychological, and catastrophic financial distress for patients due to pervasive institutional, infrastructural, and economic barriers.",
+        "relevance": "Highlights global health inequities in kidney replacement therapy and the immense out-of-pocket burden on patients in developing countries.",
+        "caveat": "Indexed in PubMed as a Systematic Review, but this is a qualitative thematic meta-synthesis of 9 small descriptive studies (n=110 total); it provides no quantitative clinical outcome data or treatment effect estimates."
+      }
+    },
+    {
+      "pmid": "43109375",
+      "doi": "10.1155/bmri/1895152",
+      "journal": "Biomed Res Int",
+      "date": "2026-01-01",
+      "authors": "Rodas-Utani G, Mamani SC, Pinedo-Avila JB, Rojas-Poma J, Saavedra-Niño VS et al.",
+      "title": "Efficacy and Safety of Melatonin in Patients With Chronic Kidney Disease on Hemodialysis: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "study_type": "Systematic review and meta-analysis",
+      "topic": "Hemodialysis",
+      "summary": "Meta-analysis of 10 RCTs (616 maintenance hemodialysis patients) evaluating melatonin versus placebo or active controls. Evidence for global sleep quality (PSQI) was very uncertain (MD -4.08, 95% CI -5.62 to -2.55). Melatonin may improve sleep duration (MD -0.86, 95% CI -1.15 to -0.56) and quality of life (MD 4.0, 95% CI 1.85 to 6.15), both with low certainty. No serious adverse events were reported.",
+      "pico": {
+        "population": "Adult chronic kidney disease patients on maintenance hemodialysis (10 RCTs, 616 participants)",
+        "intervention": "Melatonin supplementation",
+        "comparison": "Placebo or other interventions",
+        "outcome": "Global sleep quality (PSQI), sleep duration, quality of life, depression, anxiety, cognitive function, adverse events"
+      },
+      "inclusion": [
+        "Randomized controlled trials comparing melatonin with placebo or other interventions in adults on maintenance hemodialysis"
+      ],
+      "exclusion": [
+        "not specified"
+      ],
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43109375/",
+        "doi": "https://doi.org/10.1155/bmri/1895152"
+      },
+      "appraisal": {
+        "bottom_line": "Melatonin supplementation may modestly increase sleep duration (MD -0.86, 95% CI -1.15 to -0.56) and quality of life (MD 4.0, 95% CI 1.85 to 6.15) in hemodialysis patients, but evidence for overall sleep quality and psychological outcomes is very uncertain.",
+        "relevance": "Addresses a highly common, distressing symptom (sleep disruption) in maintenance hemodialysis patients using an accessible, well-tolerated therapy.",
+        "caveat": "Limited by a small combined sample size (616 patients across 10 trials), low to very low GRADE certainty, and methodological heterogeneity among primary trials."
       }
     }
   ]
