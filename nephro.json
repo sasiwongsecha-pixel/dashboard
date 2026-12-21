@@ -1,373 +1,212 @@
 {
   "meta": {
     "title": "Nephrology Literature Update",
-    "generated_at": "2026-12-15",
-    "window": "New to PubMed 2026-12-08 to 2026-12-15",
+    "generated_at": "2026-12-21",
+    "window": "New to PubMed 2026-12-14 to 2026-12-21",
     "query": "Clinical nephrology — RCTs, systematic reviews & meta-analyses (humans, English)",
     "source": "PubMed (NLM) abstracts; summaries and appraisals generated automatically from those abstracts. Each entry links to its PubMed record and DOI.",
-    "count": 11,
+    "count": 6,
     "note": "Summaries and PICO are machine analyses of the source abstracts; criteria marked “not specified” were not stated. Read the source before acting clinically.",
     "appraisal_source": "Automated critical appraisal (clinical bottom-line, relevance, caveat)."
   },
   "articles": [
     {
-      "pmid": "43170631",
-      "doi": "10.7417/CT.2027.1545",
-      "journal": "Clin Ter",
-      "date": "2027-01-01",
-      "authors": "Mohammed AR, Abdalla AE, Abdelwahid SAS, Eissa MM, Ramadan MSM et al.",
-      "title": "Anesthesia Strategies for the Prevention of Postoperative Acute Kidney Injury: A Systematic Review with Domain-Specific Meta-Analysis Across Major Surgical Procedures.",
-      "study_type": "Systematic review and meta-analysis",
-      "topic": "Acute Kidney Injury",
-      "summary": "A systematic review and meta-analysis of 18 studies (14 RCTs, 4 cohorts) evaluated seven intraoperative anesthesia strategies for preventing postoperative acute kidney injury (PO-AKI) in noncardiac surgery. Restrictive fluid therapy was associated with higher AKI risk than liberal fluid therapy across two trials (RR 1.71, 95% CI 1.29-2.27 and RR 4.62, 95% CI 2.17-9.85). Hypotension avoidance did not reduce AKI (n=7006; RR 1.05, 95% CI 0.93-1.19), and individualized blood pressure management in abdominal surgery showed no statistically significant reduction in AKI (2 trials, n=323; RR 0.82, 95% CI 0.47-1.42; Hartung-Knapp 95% CI 0.15-4.52).",
-      "pico": {
-        "population": "Adults undergoing major noncardiac surgery",
-        "intervention": "Anesthesia-related perioperative strategies (e.g., individualized BP targets, restrictive fluid therapy, hypotension avoidance, spinal anesthesia)",
-        "comparison": "Standard intraoperative care, liberal fluid therapy, non-individualized BP care, or general anesthesia",
-        "outcome": "Postoperative acute kidney injury (PO-AKI)"
-      },
-      "inclusion": [
-        "Randomized and nonrandomized comparative studies",
-        "Adults undergoing major noncardiac surgery",
-        "Assessment of at least one of seven intraoperative anesthesia-related domains"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43170631/",
-        "doi": "https://doi.org/10.7417/CT.2027.1545"
-      },
-      "appraisal": {
-        "bottom_line": "Restrictive perioperative fluid therapy increased PO-AKI risk compared to liberal fluid therapy, whereas hypotension-avoidance (RR 1.05, 95% CI 0.93-1.19) and individualized blood pressure target strategies (RR 0.82, 95% CI 0.47-1.42) did not significantly reduce AKI risk.",
-        "relevance": "Informs intraoperative hemodynamic and fluid management targets aimed at preventing postoperative AKI in noncardiac surgery.",
-        "caveat": "High heterogeneity in AKI definitions and observation windows (48 hours to 30 days); domain meta-analysis was limited by small trial count (n=323 for BP management), and vascular surgery populations were unrepresented."
-      }
-    },
-    {
-      "pmid": "43154656",
-      "doi": "10.1136/bmjopen-2026-126343",
-      "journal": "BMJ Open",
-      "date": "2026-12-08",
-      "authors": "Kim HS, Oh C, Kim T, Ju JW, Hong H et al.",
-      "title": "Hydroxyethyl starch versus crystalloid in cardiac surgery (SPROUT-5): protocol for a multicentre randomised clinical trial.",
-      "study_type": "Randomized controlled trial",
-      "topic": "Acute Kidney Injury",
-      "summary": "This article outlines the protocol for SPROUT-5, a multicenter randomized clinical trial enrolling 1,292 cardiac surgery patients across five university hospitals in South Korea. The study will compare 6% hydroxyethyl starch (HES 130/0.4 up to 20 mL/kg) versus balanced crystalloids for intraoperative fluid management to assess superiority in preventing major adverse kidney events within 7 days (MAKE7: death, stage 2-3 AKI, or new RRT).",
-      "pico": {
-        "population": "Patients undergoing cardiac surgery at 5 university hospitals in South Korea (planned n = 1,292)",
-        "intervention": "Intraoperative 6% hydroxyethyl starch 130/0.4 (up to 20 mL/kg)",
-        "comparison": "Balanced crystalloids",
-        "outcome": "Primary: Major adverse kidney events within 7 days (MAKE7; composite of all-cause mortality, stage 2 or 3 AKI, or new RRT requirement); Secondary: postop hemodynamic stability"
-      },
-      "inclusion": [
-        "Patients undergoing cardiac surgery at participating hospitals"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43154656/",
-        "doi": "https://doi.org/10.1136/bmjopen-2026-126343"
-      },
-      "appraisal": {
-        "bottom_line": "This publication represents a prospective study protocol for an ongoing randomized trial; no clinical results or patient outcomes are reported.",
-        "relevance": "Addresses whether intraoperative HES can be safely used for volume expansion during cardiac surgery without worsening short-term renal outcomes compared to crystalloids.",
-        "caveat": "PubMed categorizes this as a 'Randomized controlled trial', but it is solely a trial protocol with zero outcome data published."
-      }
-    },
-    {
-      "pmid": "43161772",
-      "doi": "10.1186/s12882-026-05478-9",
-      "journal": "BMC Nephrol",
-      "date": "2026-12-07",
-      "authors": "Hemdan K, Gabr A, Hamdan S, Ghanem A, Vallejo RS et al.",
-      "title": "An updated systematic review and meta-analysis of citrate versus heparin lock solutions in hemodialysis catheters.",
-      "study_type": "Systematic review and meta-analysis",
-      "topic": "Hemodialysis Access",
-      "summary": "A systematic review and meta-analysis of 19 comparative reports (2,955 participants; 171,325 catheter-days) evaluated citrate-based versus heparin lock solutions in hemodialysis catheter locks. Overall, citrate-based locks significantly reduced catheter-related bloodstream infections (CRBSI) compared with heparin (RR 0.35, 95% CI 0.23-0.54; p=0.0003; 12 studies). However, pure-citrate locks alone did not show a statistically significant reduction in CRBSI (RR 0.64, 95% CI 0.20-2.02; p=0.34; 6 studies). No significant differences were observed for catheter dysfunction (RR 0.85, 95% CI 0.68-1.07), exit-site infection (RR 0.69, 95% CI 0.43-1.13), or all-cause mortality (RR 0.92, 95% CI 0.76-1.12).",
-      "pico": {
-        "population": "Adult patients with hemodialysis or acute kidney replacement therapy central venous catheters (n = 2,955)",
-        "intervention": "Citrate-based catheter lock solutions (pure citrate or citrate plus antibiotic)",
-        "comparison": "Heparin catheter lock solutions",
-        "outcome": "Catheter-related bloodstream infection (CRBSI), catheter dysfunction, exit-site infection, and all-cause mortality"
-      },
-      "inclusion": [
-        "Randomized or reportedly randomized comparisons of citrate-based and heparin locks",
-        "Adults with hemodialysis or acute kidney replacement therapy catheters"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43161772/",
-        "doi": "https://doi.org/10.1186/s12882-026-05478-9"
-      },
-      "appraisal": {
-        "bottom_line": "Citrate-based catheter locks overall reduce CRBSI compared to heparin (RR 0.35, 95% CI 0.23-0.54), but this benefit is driven by citrate-plus-antibiotic solutions; pure citrate locks alone failed to significantly lower CRBSI risk (RR 0.64, 95% CI 0.20-2.02).",
-        "relevance": "Clarifies that adding antimicrobial agents to citrate locks is key for preventing CRBSI in hemodialysis catheters, whereas switching to pure citrate alone does not show standard superior infection prevention over heparin.",
-        "caveat": "Pooled analyses combined catheter-level and patient-level binary risks while separating catheter-day rates; pure citrate subgroup was underpowered and yielded wide confidence intervals."
-      }
-    },
-    {
-      "pmid": "43159135",
-      "doi": "10.1111/ctr.70775",
-      "journal": "Clin Transplant",
-      "date": "2026-12-01",
-      "authors": "Hussein AM, Hammadeh BM, Asassfeh A, Yaghi G, Suboh D et al.",
-      "title": "Does It Matter When a Kidney Is Transplanted? In-Hours Versus out-of-Hours Outcomes in 169 429 Recipients: A Systematic Review, Meta-Analysis, and Meta-Regression.",
-      "study_type": "Systematic review and meta-analysis",
-      "topic": "Kidney Transplantation",
-      "summary": "A systematic review and meta-analysis of 15 observational cohort studies comprising 169,429 adult kidney transplant recipients compared daytime versus nighttime and weekday versus weekend surgical timing. Daytime versus nighttime surgery was not associated with differences in 1-year mortality (RR 1.03, 95% CI 0.48-2.24), 1-year graft failure (RR 1.09, 95% CI 0.77-1.52), 5-year graft failure (RR 0.67, 95% CI 0.29-1.55), acute rejection (RR 1.14, 95% CI 0.91-1.43), or DGF (RR 0.94, 95% CI 0.87-1.03). Weekday versus weekend surgery also showed no significant differences for 1-year graft failure (RR 1.01, 95% CI 0.94-1.09), acute rejection (RR 1.00, 95% CI 0.97-1.03), or DGF (RR 1.01, 95% CI 0.99-1.03).",
-      "pico": {
-        "population": "Adult kidney transplant recipients (predominantly deceased-donor; n = 169,429)",
-        "intervention": "Daytime or weekday operative timing",
-        "comparison": "Nighttime or weekend operative timing",
-        "outcome": "1-year mortality, 1- and 5-year allograft failure, acute graft rejection, delayed graft function (DGF), and surgical complications"
-      },
-      "inclusion": [
-        "Comparative studies of adult kidney transplantation",
-        "Stratification by diurnal (daytime vs. nighttime) or calendar (weekday vs. weekend) operative timing"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43159135/",
-        "doi": "https://doi.org/10.1111/ctr.70775"
-      },
-      "appraisal": {
-        "bottom_line": "Out-of-hours (nighttime or weekend) kidney transplantation shows no significant association with increased graft loss, mortality, acute rejection, or delayed graft function compared to daytime/weekday surgery.",
-        "relevance": "Supports proceeding with deceased-donor kidney transplantation when organs become available overnight or on weekends to minimize cold ischemia time.",
-        "caveat": "Synthesized evidence relies entirely on observational cohort studies, 12 of 15 having a serious risk of bias (ROBINS-I); overall GRADE certainty of evidence ranged from very low to moderate."
-      }
-    },
-    {
-      "pmid": "43156110",
-      "doi": "10.1080/0886022X.2026.2762580",
-      "journal": "Ren Fail",
-      "date": "2026-12-08",
-      "authors": "Wang Y, Hu S, Gao C, Liu L, Zhang H et al.",
-      "title": "Belatacept conversion after kidney transplantation: a systematic review and meta-analysis of kidney function, graft failure, and conversion timing.",
-      "study_type": "Systematic review and meta-analysis",
-      "topic": "Kidney Transplantation",
-      "summary": "A systematic review and meta-analysis of 8 studies (10 reports) evaluated adult kidney transplant recipients converting from calcineurin inhibitors (CNIs) to belatacept compared with continuing CNI therapy. Belatacept conversion was associated with significantly higher follow-up eGFR (MD 5.50 mL/min/1.73 m2; 95% CI 3.59-7.40; I2=39.8%) and a lower cumulative risk of graft failure (RR 0.47; 95% CI 0.35-0.63; I2=0%). Observational evidence on conversion timing (early vs. late) was sparse and inconclusive.",
-      "pico": {
-        "population": "Adult kidney transplant recipients receiving CNI-based maintenance immunosuppression",
-        "intervention": "Elective conversion from CNI to belatacept",
-        "comparison": "Continued CNI-based therapy (or early vs. late conversion timing)",
-        "outcome": "Estimated glomerular filtration rate (eGFR) and kidney allograft failure"
-      },
-      "inclusion": [
-        "Randomized controlled trials and comparative cohort studies",
-        "Adult kidney transplant recipients converting from CNI maintenance to belatacept"
-      ],
-      "exclusion": [
-        "De novo belatacept administration studies"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43156110/",
-        "doi": "https://doi.org/10.1080/0886022X.2026.2762580"
-      },
-      "appraisal": {
-        "bottom_line": "Converting kidney transplant recipients from CNI maintenance therapy to belatacept is associated with a 5.50 mL/min/1.73 m2 increase in follow-up eGFR and a 53% reduction in cumulative graft failure risk (RR 0.47, 95% CI 0.35-0.63).",
-        "relevance": "Provides quantitative evidence supporting belatacept conversion to preserve allograft function and reduce late graft failure in stable CNI-treated transplant recipients.",
-        "caveat": "Timing comparisons (early vs. late conversion) were based on very sparse observational data prone to selection bias and confounding; meta-analysis combines both randomized trials and cohort studies."
-      }
-    },
-    {
-      "pmid": "43149221",
-      "doi": "10.1016/j.jvn.2026.09.004",
-      "journal": "J Vasc Nurs",
-      "date": "2026-09-28",
-      "authors": "Souza Júnior EV, Alves DA, Alonso CDS, Rosa RS, Sawada NO",
-      "title": "Buttonhole versus rope-ladder cannulation techniques for arteriovenous fistula access in adult patients undergoing hemodialysis: An updated systematic review and meta-analysis of infectious, vascular, pain, and quality-of-life outcomes.",
-      "study_type": "Systematic review and meta-analysis",
-      "topic": "Hemodialysis Access",
-      "summary": "A systematic review and meta-analysis of 14 studies (18,643 hemodialysis patients) evaluated buttonhole versus rope-ladder AV fistula cannulation. Buttonhole cannulation was associated with a higher risk of bacteremia (RR 3.74, 95% CI 1.64-8.51; p=0.002), but lower risk of fistula thrombosis (RR 0.49, 95% CI 0.36-0.68; p<0.001) and aneurysm formation (RR 0.26, 95% CI 0.16-0.43; p<0.001). No significant differences were found for cannulation pain (SMD 0.04, 95% CI -0.19 to 0.27; p=0.73) or bleeding (RR 0.74, 95% CI 0.46-1.20; p=0.22).",
-      "pico": {
-        "population": "Adult patients undergoing hemodialysis via an arteriovenous fistula (n = 18,643)",
-        "intervention": "Buttonhole cannulation technique",
-        "comparison": "Rope-ladder cannulation technique",
-        "outcome": "Local infection, bacteremia, thrombosis, aneurysm formation, bleeding, pain, and quality of life"
-      },
-      "inclusion": [
-        "Comparative studies evaluating buttonhole vs. rope-ladder cannulation in adult hemodialysis patients with AV fistulas"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43149221/",
-        "doi": "https://doi.org/10.1016/j.jvn.2026.09.004"
-      },
-      "appraisal": {
-        "bottom_line": "Buttonhole cannulation reduces AV fistula structural complications (thrombosis RR 0.49, aneurysm RR 0.26), but carries a nearly 4-fold higher risk of bacteremia (RR 3.74, 95% CI 1.64-8.51) compared with rope-ladder cannulation.",
-        "relevance": "Defines the clinical trade-off between preservation of fistula anatomy and heightened risk of serious systemic infectious complications when selecting cannulation techniques.",
-        "caveat": "77.3% of the pooled cohort received rope-ladder cannulation across observational studies; potential residual confounding regarding strict hygienic protocol adherence exists."
-      }
-    },
-    {
-      "pmid": "43147561",
-      "doi": "10.1001/jamanetworkopen.2026.47251",
-      "journal": "JAMA Netw Open",
-      "date": "2026-12-01",
-      "authors": "Girerd S, Jaisser F, Duarte K, Ducloux D, Caillard S et al.",
-      "title": "Eplerenone After Kidney Transplant From Expanded Criteria Donors: A Randomized Clinical Trial.",
-      "study_type": "Randomized controlled trial",
-      "topic": "Kidney Transplantation",
-      "summary": "A randomized clinical trial in 7 French centers evaluated 132 adult hemodialysis recipients of single or dual deceased expanded criteria donor (ECD) kidney transplants. Patients were randomized 1:1 to perioperative oral eplerenone (25 mg q12h for 4 days starting pre-op; n=69) or matching placebo (n=63). At 3 months, measured GFR (iohexol clearance) was 43.6 mL/min/1.73m2 with eplerenone vs 40.0 mL/min/1.73m2 with placebo (median difference 1.9, 95% CI -4.0 to 7.6; P=0.52). Delayed graft function occurred in 30% of both groups, and 3-year eGFR (49.3 vs 46.0 mL/min/1.73m2; P=0.39) and graft survival (78% vs 77%) did not differ.",
-      "pico": {
-        "population": "Adult hemodialysis patients receiving single or dual deceased expanded criteria donor (ECD) kidney transplants (n = 132)",
-        "intervention": "Short-term perioperative eplerenone (25 mg every 12 hours for 4 days, starting <2 hours pre-transplant)",
-        "comparison": "Matching placebo",
-        "outcome": "Primary: Measured GFR (iohexol clearance) at 3 months; Secondary: Delayed graft function, hyperkalemia (>6 mmol/L), 3-year eGFR, graft and patient survival"
-      },
-      "inclusion": [
-        "Adult hemodialysis patients undergoing single or dual deceased ECD kidney transplantation"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43147561/",
-        "doi": "https://doi.org/10.1001/jamanetworkopen.2026.47251"
-      },
-      "appraisal": {
-        "bottom_line": "Short-term perioperative eplerenone did not significantly improve measured GFR at 3 months (median difference 1.9 mL/min/1.73m2, 95% CI -4.0 to 7.6) or reduce delayed graft function in ECD kidney transplant recipients.",
-        "relevance": "Demonstrates that brief mineralocorticoid receptor antagonist therapy perioperatively does not mitigate ischemia/reperfusion injury or enhance functional recovery in marginal deceased donor renal transplants.",
-        "caveat": "Trial sample size was small (n=132), yielding a wide 95% confidence interval that leaves minor clinical benefit or harm unruled out."
-      }
-    },
-    {
-      "pmid": "43144846",
-      "doi": "10.1111/nhs.70461",
-      "journal": "Nurs Health Sci",
-      "date": "2026-12-01",
-      "authors": "Bulut E, Erol O, Ustundag S",
-      "title": "Effects of Virtual Reality and Breathing Exercises on Symptoms and Quality of Life in Patients Receiving Hemodialysis: A Randomized Controlled Trial.",
-      "study_type": "Randomized controlled trial",
-      "topic": "Hemodialysis Care",
-      "summary": "A 3-arm randomized controlled trial of 138 hemodialysis patients across five centers evaluated intradialytic virtual reality (VR) or breathing exercises over 3 weeks compared with standard care control. Both VR and breathing exercise interventions improved general, physical, and psychological quality-of-life scores from baseline. VR was associated with higher post-intervention QoL scores in multiple domains and lower frequency of dry mouth, chest pain, and irritability at week 1.",
-      "pico": {
-        "population": "Hemodialysis patients across 5 centers (n = 138)",
-        "intervention": "Intradialytic virtual reality (VR) sessions OR intradialytic breathing exercises (administered for 3 weeks)",
-        "comparison": "Standard hemodialysis care control group",
-        "outcome": "Health-related quality of life (WHOQOL-BREF) and symptom burden (Dialysis Symptom Index)"
-      },
-      "inclusion": [
-        "Patients receiving maintenance hemodialysis at 5 participating centers"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43144846/",
-        "doi": "https://doi.org/10.1111/nhs.70461"
-      },
-      "appraisal": {
-        "bottom_line": "Three weeks of intradialytic virtual reality or breathing exercises improved patient-reported quality of life, with VR reducing short-term symptom frequency (dry mouth, chest pain, irritability) at 1 week.",
-        "relevance": "Provides low-risk non-pharmacological nursing interventions to alleviate symptoms and enhance quality of life during hemodialysis treatments.",
-        "caveat": "Very short intervention duration (3 weeks), non-blinded behavioral trial design, retrospective trial registration, and lack of long-term post-intervention follow-up."
-      }
-    },
-    {
-      "pmid": "43168024",
-      "doi": "10.47391/JPMA.40541",
-      "journal": "J Pak Med Assoc",
-      "date": "2026-10-01",
-      "authors": "Kumar K, Sarwar S, Abbas R, Vallani N, Jaffry NH et al.",
-      "title": "Efficacy of ferric carboxymaltose versus iron sucrose in non-dialysis dependent chronic kidney disease.",
-      "study_type": "Randomized controlled trial",
-      "topic": "CKD Anemia",
-      "summary": "A randomized controlled trial of 128 non-dialysis CKD stage 3-5a patients with iron deficiency anemia compared ferric carboxymaltose (FCM; n=64) versus iron sucrose (n=64). After 8 weeks, TSAT and serum ferritin improved significantly more in the FCM group compared to iron sucrose (p<0.001). Baseline hemoglobin levels (p=0.81) and overall adverse event rates (p=0.24) did not differ significantly between groups.",
-      "pico": {
-        "population": "Non-dialysis-dependent CKD stage 3-5a patients with iron deficiency anemia (n = 128)",
-        "intervention": "Intravenous ferric carboxymaltose (FCM)",
-        "comparison": "Intravenous iron sucrose",
-        "outcome": "Transferrin saturation (TSAT), serum ferritin, hemoglobin improvement at 4 and 8 weeks, adverse events"
-      },
-      "inclusion": [
-        "Patients with non-dialysis-dependent CKD stages 3-5a",
-        "Iron deficiency anemia",
-        "Outpatient presentation at SIUT Nephrology OPD"
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43168024/",
-        "doi": "https://doi.org/10.47391/JPMA.40541"
-      },
-      "appraisal": {
-        "bottom_line": "Ferric carboxymaltose was more effective than iron sucrose at repleting iron parameters (TSAT and ferritin, p<0.001) over 8 weeks with comparable safety in non-dialysis CKD stages 3-5a.",
-        "relevance": "Supports FCM as an efficient intravenous iron formulation for correcting iron deficiency in non-dialysis CKD outpatients.",
-        "caveat": "The abstract reports p-values without absolute values, mean differences, or 95% confidence intervals for hemoglobin change or iron parameter outcomes between groups."
-      }
-    },
-    {
-      "pmid": "43155634",
-      "doi": "10.1186/s12887-026-07540-9",
-      "journal": "BMC Pediatr",
-      "date": "2026-09-18",
-      "authors": "Shi X, Zhu H, Yahefu A, Kari A",
-      "title": "Association of hyperchloremia with mortality and acute kidney injury in critically ill children: a systematic review and meta-analysis.",
-      "study_type": "Systematic review and meta-analysis",
-      "topic": "Pediatric Nephrology",
-      "summary": "A systematic review and meta-analysis of 6 observational cohorts (22,996 pediatric intensive care unit patients) evaluated the association of hyperchloremia with mortality and AKI. An exploratory synthesis of two studies showed higher odds of short-term mortality associated with mean chloride during the first 7 PICU days (pooled aOR 2.34, 95% CI 1.57-3.48; low certainty). An exploratory synthesis of three studies showed higher odds of AKI associated with ICU-period hyperchloremia (pooled aOR 2.10, 95% CI 1.58-2.79; very low certainty).",
-      "pico": {
-        "population": "Critically ill pediatric patients (aged 0-18 years) in the pediatric intensive care unit (n = 22,996)",
-        "intervention": "Hyperchloremia (thresholds >109, ≥110, or >110 mmol/L at admission, peak, or mean ICU stay)",
-        "comparison": "Normochloremia",
-        "outcome": "Short-term mortality (PICU, hospital, or 28-day) and acute kidney injury (KDIGO or ICD-9/10 codes)"
-      },
-      "inclusion": [
-        "Critically ill patients aged 0-18 years in PICUs",
-        "Reporting adjusted associations of hyperchloremia with short-term mortality or AKI"
-      ],
-      "exclusion": [
-        "Studies reporting unadjusted association estimates only"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43155634/",
-        "doi": "https://doi.org/10.1186/s12887-026-07540-9"
-      },
-      "appraisal": {
-        "bottom_line": "ICU-period hyperchloremia is associated with increased odds of short-term mortality (pooled aOR 2.34, 95% CI 1.57-3.48) and acute kidney injury (pooled aOR 2.10, 95% CI 1.58-2.79) in critically ill children.",
-        "relevance": "Highlights serum chloride monitoring and avoiding high-chloride IV fluids in pediatric intensive care to prevent potential AKI and excess mortality.",
-        "caveat": "Purely observational evidence that cannot establish causality; pooled analyses were based on very small study counts (2-3 studies) with heterogeneous hyperchloremia definitions and very low to low certainty of evidence."
-      }
-    },
-    {
-      "pmid": "43155526",
-      "doi": "10.1186/s12882-026-05324-y",
-      "journal": "BMC Nephrol",
-      "date": "2026-09-18",
-      "authors": "Li Y, Xiang F, Shen Z, Zhang X, Ding X",
-      "title": "The effect of HIF-PHIs on anemia in non-dialysis-dependent CKD patients: a systematic review and network meta-analysis.",
+      "pmid": "43208715",
+      "doi": "10.1155/humu/4219838",
+      "journal": "Hum Mutat",
+      "date": "2026-12-17",
+      "authors": "Zhang Q, Wang Y, Li S, Hu P, Sun S et al.",
+      "title": "TRIM8 Mutations in FSGS-NEDS: A Systematic Review and Case Report.",
       "study_type": "Systematic review",
-      "topic": "CKD Anemia",
-      "summary": "A Bayesian random-effects network meta-analysis of 31 RCTs (16,403 non-dialysis CKD patients) compared HIF-PHIs, ESAs, and placebo. Compared with placebo, all six HIF-PHIs and ESAs significantly increased hemoglobin. Roxadustat achieved the highest overall mean increase in Hb vs placebo (MD 1.66 g/dL, 95% CrI 1.36 to 1.97), followed by enarodustat (MD 1.43 g/dL, 95% CrI 0.75 to 2.11). Overall, HIF-PHIs decreased hepcidin, TSAT, and ferritin while increasing total iron-binding capacity (TIBC).",
+      "topic": "Genetics / FSGS",
+      "summary": "This study reports a novel TRIM8 mutation (c.1153G>T; p.Glu385*) in a 23-year-old female with adult-onset FSGS and intellectual disability, and reviews the clinical spectrum of neuro-renal syndrome.",
       "pico": {
-        "population": "Non-dialysis-dependent CKD patients with anemia (n = 16,403 across 31 RCTs)",
-        "intervention": "Hypoxia-inducible factor prolyl hydroxylase inhibitors (HIF-PHIs: roxadustat, enarodustat, daprodustat, vadadustat, molidustat, desidustat)",
-        "comparison": "Erythropoiesis-stimulating agents (ESAs) or placebo",
-        "outcome": "Hemoglobin increase from baseline, iron metabolism parameters (hepcidin, TSAT, ferritin, TIBC)"
+        "population": "A 23-year-old female with nephrotic syndrome and intellectual disability.",
+        "intervention": "Whole-exome sequencing (WES) and Sanger sequencing.",
+        "comparison": "Previously reported cases of TRIM8 mutations.",
+        "outcome": "Identification of a novel C-terminal TRIM8 mutation and clinical phenotype (adult onset, absence of epilepsy, favorable renal prognosis)."
       },
       "inclusion": [
-        "Randomized controlled trials evaluating HIF-PHIs in patients with anemia and non-dialysis CKD"
+        "Patients with TRIM8 mutations and neuro-renal syndrome (FSGS-NEDS)."
       ],
       "exclusion": [
         "not specified"
       ],
       "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43155526/",
-        "doi": "https://doi.org/10.1186/s12882-026-05324-y"
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43208715/",
+        "doi": "https://doi.org/10.1155/humu/4219838"
       },
       "appraisal": {
-        "bottom_line": "HIF-PHIs and ESAs effectively increase hemoglobin compared to placebo in non-dialysis CKD, with roxadustat showing the largest mean increase (MD 1.66 g/dL, 95% CrI 1.36-1.97); HIF-PHIs additionally promote iron mobilization by reducing hepcidin and ferritin.",
-        "relevance": "Provides comparative efficacy and iron metabolism ranking data for choosing HIF-PHIs versus ESAs in non-dialysis CKD anemia.",
-        "caveat": "Relative ranking among active agents relied heavily on indirect comparisons with protocol heterogeneity, limited direct head-to-head trials, and potential trial sponsorship influence. PubMed lists this as a 'Systematic review' missing the meta-analysis tag."
+        "bottom_line": "A novel TRIM8 mutation (p.Glu385*) was identified in a patient with adult-onset FSGS and intellectual disability, representing a milder phenotype of neuro-renal syndrome characterized by the absence of epilepsy and good response to symptomatic treatment.",
+        "relevance": "Nephrologists should consider TRIM8 mutations in patients presenting with the combination of FSGS and neurodevelopmental delays, even if epilepsy is absent or onset is in adulthood.",
+        "caveat": "This is a single case report and narrative review; the 'systematic review' label in the title may be an overstatement of the literature synthesis provided."
+      }
+    },
+    {
+      "pmid": "43190018",
+      "doi": "10.7717/peerj.21950",
+      "journal": "PeerJ",
+      "date": "2026-12-11",
+      "authors": "Castro Nuñez MB, Sevillano OR, Murillo Carrasco AG, Liendo Liendo C, Diaz-Obregón DZ et al.",
+      "title": "Inflammatory biomarkers and erythropoietin resistance in hemodialysis: a systematic review of neutrophil-to-lymphocyte ratio, platelet-to-lymphocyte ratio, and lymphocyte-to-monocyte ratio.",
+      "study_type": "Systematic review",
+      "topic": "Hemodialysis / Anemia",
+      "summary": "A systematic review of 10 observational studies evaluating whether lymphocyte-derived inflammatory ratios (NLR, PLR, LMR) predict erythropoietin (EPO) resistance in hemodialysis patients.",
+      "pico": {
+        "population": "Hemodialysis patients.",
+        "intervention": "Neutrophil-to-lymphocyte ratio (NLR), platelet-to-lymphocyte ratio (PLR), and lymphocyte-to-monocyte ratio (LMR).",
+        "comparison": "Standard inflammatory markers or no marker.",
+        "outcome": "Erythropoietin resistance index (ERI)."
+      },
+      "inclusion": [
+        "Observational analytical studies published between 2000 and 2025.",
+        "Evaluation of NLR, PLR, or LMR and EPO resistance in hemodialysis."
+      ],
+      "exclusion": [
+        "not specified"
+      ],
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43190018/",
+        "doi": "https://doi.org/10.7717/peerj.21950"
+      },
+      "appraisal": {
+        "bottom_line": "Elevated NLR and PLR are significantly associated with higher EPO resistance, though they explain very little of the variance in resistance (R² ~0.03 for NLR and ~0.10 for PLR).",
+        "relevance": "While these ratios are inexpensive and accessible, their incremental value over established markers like CRP remains unproven for clinical decision-making in anemia management.",
+        "caveat": "The included studies were observational with frequent lack of control for key confounders such as iron status and dialysis adequacy; evidence for LMR was insufficient to draw conclusions."
+      }
+    },
+    {
+      "pmid": "43194296",
+      "doi": "10.1080/0886022X.2026.2771635",
+      "journal": "Ren Fail",
+      "date": "2026-12-15",
+      "authors": "Zhang Z, He A, Chen J, Zheng L, Gao W et al.",
+      "title": "Timing matters in corticosteroid minimization after kidney transplantation: a systematic review and network meta-analysis of randomized trials.",
+      "study_type": "Systematic review",
+      "topic": "Transplantation",
+      "summary": "A systematic review and network meta-analysis of 49 trial families comparing different timings of corticosteroid minimization in kidney transplant recipients.",
+      "pico": {
+        "population": "Adult kidney-only transplant recipients.",
+        "intervention": "Perioperative-only avoidance (day 0-3) or early withdrawal (day 4-14).",
+        "comparison": "Maintenance corticosteroids (beyond day 14).",
+        "outcome": "Biopsy-proven acute rejection (BPAR) at ≤12 months."
+      },
+      "inclusion": [
+        "Randomized kidney-transplant trials.",
+        "Adult-focused kidney-only trials."
+      ],
+      "exclusion": [
+        "not specified"
+      ],
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43194296/",
+        "doi": "https://doi.org/10.1080/0886022X.2026.2771635"
+      },
+      "appraisal": {
+        "bottom_line": "Perioperative-only avoidance (0-3 days) was associated with the highest risk of BPAR compared to maintenance (RR 2.40, 95% CrI 1.63-3.53) and early withdrawal (RR 1.57, 95% CrI 1.09-2.35). Early withdrawal (4-14 days) also increased BPAR risk vs maintenance (RR 1.52, 95% CrI 1.06-2.15).",
+        "relevance": "The data suggest that a short 4-14 day course of steroids may be a safer minimization strategy than ultra-early avoidance, balancing rejection risk and metabolic benefits.",
+        "caveat": "The primary BPAR network analysis was limited to only 9 trial families (2,690 participants), and long-term graft survival outcomes were not the primary focus."
+      }
+    },
+    {
+      "pmid": "43206909",
+      "doi": "10.1186/s12902-026-02586-3",
+      "journal": "BMC Endocr Disord",
+      "date": "2026-09-29",
+      "authors": "Ayar Y, Kahveci̇oglu S, Aktas N, Akarsu O, Bilen N",
+      "title": "Cardiorenal effects of SGLT2 inhibitors, GLP-1 receptor agonists, and nonsteroidal mineralocorticoid receptor antagonists in type 2 diabetes: a systematic review and meta-analysis.",
+      "study_type": "Systematic review and meta-analysis",
+      "topic": "Diabetic Kidney Disease",
+      "summary": "A meta-analysis of 23 RCTs evaluating the pooled cardiorenal effects of SGLT2 inhibitors, GLP-1 receptor agonists, and nonsteroidal MRAs in type 2 diabetes.",
+      "pico": {
+        "population": "Adults with type 2 diabetes mellitus (T2DM).",
+        "intervention": "SGLT2 inhibitors, GLP-1 receptor agonists, or nonsteroidal mineralocorticoid receptor antagonists (NSMRAs).",
+        "comparison": "Placebo or standard care.",
+        "outcome": "Renal adverse outcomes and cardiovascular events."
+      },
+      "inclusion": [
+        "Randomized controlled trials (2010-2024).",
+        "Adults with T2DM.",
+        "Reporting renal and/or cardiovascular outcomes."
+      ],
+      "exclusion": [
+        "not specified"
+      ],
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43206909/",
+        "doi": "https://doi.org/10.1186/s12902-026-02586-3"
+      },
+      "appraisal": {
+        "bottom_line": "Treatment with SGLT2i, GLP-1RA, or NSMRAs was associated with significant reductions in renal adverse outcomes (pooled HR 0.72, 95% CI 0.67-0.78) and cardiovascular events (pooled HR 0.85, 95% CI 0.82-0.88).",
+        "relevance": "This study supports the use of these three distinct drug classes as complementary pillars of cardiorenal protection in diabetic kidney disease.",
+        "caveat": "The analysis pools three pharmacologically distinct drug classes into a single effect size, which may obscure important differences in their individual clinical profiles and specific benefits."
+      }
+    },
+    {
+      "pmid": "43193901",
+      "doi": "10.1186/s12882-026-05399-7",
+      "journal": "BMC Nephrol",
+      "date": "2026-09-24",
+      "authors": "Chen Y, Yu W, Gao Y, Gao X, Qian J",
+      "title": "APRIL- and BAFF/APRIL-targeted therapies for IgA nephropathy: meta-analysis of placebo-controlled trials.",
+      "study_type": "Meta-analysis",
+      "topic": "Glomerular Disease",
+      "summary": "A meta-analysis of 7 RCTs evaluating the efficacy of APRIL and BAFF/APRIL-targeted therapies in patients with IgA nephropathy.",
+      "pico": {
+        "population": "Adults with biopsy-confirmed primary IgA nephropathy (IgAN).",
+        "intervention": "APRIL-targeted or BAFF/APRIL-targeted therapies.",
+        "comparison": "Placebo.",
+        "outcome": "24-hour urinary protein-to-creatinine ratio (UPCR) and eGFR."
+      },
+      "inclusion": [
+        "Double-blind, parallel-group randomized controlled trials.",
+        "Adults with biopsy-confirmed primary IgAN."
+      ],
+      "exclusion": [
+        "not specified"
+      ],
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43193901/",
+        "doi": "https://doi.org/10.1186/s12882-026-05399-7"
+      },
+      "appraisal": {
+        "bottom_line": "Targeted therapies significantly reduced 24-hour UPCR (Ratio of Means 0.52, 95% CI 0.46-0.59) and showed a short-term eGFR benefit (MD 5.68 mL/min/1.73m², 95% CI 3.94-7.41) compared to placebo.",
+        "relevance": "Biologics targeting the APRIL/BAFF pathway show potent anti-proteinuric effects and represent a promising new therapeutic class for IgAN.",
+        "caveat": "The analysis relies heavily on interim phase 2/3 data; long-term eGFR slope data and durable immune safety (given the numerical increase in infections) are not yet established."
+      }
+    },
+    {
+      "pmid": "43209059",
+      "doi": "10.2174/011573403X435389251202053144",
+      "journal": "Curr Cardiol Rev",
+      "date": "2026-01-01",
+      "authors": "Sultanbaeva N, Mukhamedova S, Umarova S, Mullabaeva G",
+      "title": "Clinical Efficacy of SGLT2 Inhibitors in Chronic Heart Failure and Chronic Kidney Disease: A Systematic Review and Meta-analysis.",
+      "study_type": "Systematic review and meta-analysis",
+      "topic": "CKD / Heart Failure",
+      "summary": "A systematic review and meta-analysis of 14 studies (n=27,792) evaluating the cardiorenal effects of empagliflozin in patients with comorbid chronic heart failure and chronic kidney disease.",
+      "pico": {
+        "population": "Patients with both chronic heart failure (CHF) and chronic kidney disease (CKD).",
+        "intervention": "Empagliflozin.",
+        "comparison": "Placebo.",
+        "outcome": "Cardiovascular mortality, hospitalization rates, and CKD progression."
+      },
+      "inclusion": [
+        "Randomized controlled trials comparing empagliflozin with placebo.",
+        "Patients with both CHF and CKD.",
+        "Published between 2010 and 2024."
+      ],
+      "exclusion": [
+        "not specified"
+      ],
+      "links": {
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43209059/",
+        "doi": "https://doi.org/10.2174/011573403X435389251202053144"
+      },
+      "appraisal": {
+        "bottom_line": "Empagliflozin significantly reduced cardiovascular mortality (OR 0.76, 95% CI 0.70-0.82), hospitalization rates (OR 0.74, 95% CI 0.70-0.79), and CKD progression (OR 0.80, 95% CI 0.74-0.87) in patients with CHF and CKD.",
+        "relevance": "Confirms the cardiorenal benefits of empagliflozin specifically in the high-risk population with both heart failure and kidney disease, independent of ejection fraction.",
+        "caveat": "The abstract uses Odds Ratios (OR) for time-to-event outcomes, which may not be the most appropriate measure for these trials, and the specific definition of 'CKD progression' was not provided."
       }
     }
   ]
