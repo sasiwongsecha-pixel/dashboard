@@ -1,212 +1,148 @@
 {
   "meta": {
     "title": "Nephrology Literature Update",
-    "generated_at": "2026-12-21",
-    "window": "New to PubMed 2026-12-14 to 2026-12-21",
+    "generated_at": "2026-12-28",
+    "window": "New to PubMed 2026-12-21 to 2026-12-28",
     "query": "Clinical nephrology — RCTs, systematic reviews & meta-analyses (humans, English)",
     "source": "PubMed (NLM) abstracts; summaries and appraisals generated automatically from those abstracts. Each entry links to its PubMed record and DOI.",
-    "count": 6,
+    "count": 4,
     "note": "Summaries and PICO are machine analyses of the source abstracts; criteria marked “not specified” were not stated. Read the source before acting clinically.",
     "appraisal_source": "Automated critical appraisal (clinical bottom-line, relevance, caveat)."
   },
   "articles": [
     {
-      "pmid": "43208715",
-      "doi": "10.1155/humu/4219838",
-      "journal": "Hum Mutat",
-      "date": "2026-12-17",
-      "authors": "Zhang Q, Wang Y, Li S, Hu P, Sun S et al.",
-      "title": "TRIM8 Mutations in FSGS-NEDS: A Systematic Review and Case Report.",
-      "study_type": "Systematic review",
-      "topic": "Genetics / FSGS",
-      "summary": "This study reports a novel TRIM8 mutation (c.1153G>T; p.Glu385*) in a 23-year-old female with adult-onset FSGS and intellectual disability, and reviews the clinical spectrum of neuro-renal syndrome.",
+      "pmid": "43229459",
+      "doi": "10.1111/jnu.70167",
+      "journal": "J Nurs Scholarsh",
+      "date": "2027-01-01",
+      "authors": "Shen L, Chang Y, Wan W, Wang S, Shen H et al.",
+      "title": "Efficacy of Virtual Reality in Managing Symptoms for Hemodialysis Patients: A Meta-Analysis.",
+      "study_type": "Systematic review and meta-analysis",
+      "topic": "Dialysis / Digital Therapeutics",
+      "summary": "A meta-analysis of 19 RCTs involving 975 adult maintenance hemodialysis patients demonstrated that virtual reality (VR) interventions significantly reduced overall symptom burden (SMD = -1.84, 95% CI -3.53 to -0.16), vascular access cannulation pain (SMD = -1.80, 95% CI -2.51 to -1.08), overall anxiety (SMD = -1.18, 95% CI -2.35 to -0.01), and depressive symptoms (SMD = -1.30, 95% CI -2.49 to -0.12), while improving quality of life (SMD = 1.02, 95% CI 0.66 to 1.37). Data for sleep quality and fatigue were limited and synthesized narratively.",
       "pico": {
-        "population": "A 23-year-old female with nephrotic syndrome and intellectual disability.",
-        "intervention": "Whole-exome sequencing (WES) and Sanger sequencing.",
-        "comparison": "Previously reported cases of TRIM8 mutations.",
-        "outcome": "Identification of a novel C-terminal TRIM8 mutation and clinical phenotype (adult onset, absence of epilepsy, favorable renal prognosis)."
+        "population": "Adult maintenance hemodialysis patients",
+        "intervention": "Virtual reality (VR) interventions",
+        "comparison": "Routine standard care",
+        "outcome": "Overall symptom burden, vascular access cannulation pain, anxiety, depressive symptoms, quality of life, sleep quality, and fatigue"
       },
       "inclusion": [
-        "Patients with TRIM8 mutations and neuro-renal syndrome (FSGS-NEDS)."
+        "Randomized controlled trials",
+        "Investigating VR interventions versus routine standard care",
+        "Adult hemodialysis patients"
       ],
       "exclusion": [
         "not specified"
       ],
       "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43208715/",
-        "doi": "https://doi.org/10.1155/humu/4219838"
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43229459/",
+        "doi": "https://doi.org/10.1111/jnu.70167"
       },
       "appraisal": {
-        "bottom_line": "A novel TRIM8 mutation (p.Glu385*) was identified in a patient with adult-onset FSGS and intellectual disability, representing a milder phenotype of neuro-renal syndrome characterized by the absence of epilepsy and good response to symptomatic treatment.",
-        "relevance": "Nephrologists should consider TRIM8 mutations in patients presenting with the combination of FSGS and neurodevelopmental delays, even if epilepsy is absent or onset is in adulthood.",
-        "caveat": "This is a single case report and narrative review; the 'systematic review' label in the title may be an overstatement of the literature synthesis provided."
+        "bottom_line": "VR interventions significantly reduce self-reported cannulation pain, psychological distress, and overall symptom burden while enhancing quality of life in patients on maintenance hemodialysis.",
+        "relevance": "Provides nephrologists and dialysis units with evidence for a non-pharmacological digital therapeutic to mitigate acute procedural pain (cannulation) and chronic distress during hemodialysis sessions.",
+        "caveat": "Substantial heterogeneity was reported across several pooled outcomes, total participant numbers across 19 trials were modest (n = 975), and effects on fatigue and sleep quality could not be quantitatively pooled."
       }
     },
     {
-      "pmid": "43190018",
-      "doi": "10.7717/peerj.21950",
-      "journal": "PeerJ",
-      "date": "2026-12-11",
-      "authors": "Castro Nuñez MB, Sevillano OR, Murillo Carrasco AG, Liendo Liendo C, Diaz-Obregón DZ et al.",
-      "title": "Inflammatory biomarkers and erythropoietin resistance in hemodialysis: a systematic review of neutrophil-to-lymphocyte ratio, platelet-to-lymphocyte ratio, and lymphocyte-to-monocyte ratio.",
-      "study_type": "Systematic review",
-      "topic": "Hemodialysis / Anemia",
-      "summary": "A systematic review of 10 observational studies evaluating whether lymphocyte-derived inflammatory ratios (NLR, PLR, LMR) predict erythropoietin (EPO) resistance in hemodialysis patients.",
-      "pico": {
-        "population": "Hemodialysis patients.",
-        "intervention": "Neutrophil-to-lymphocyte ratio (NLR), platelet-to-lymphocyte ratio (PLR), and lymphocyte-to-monocyte ratio (LMR).",
-        "comparison": "Standard inflammatory markers or no marker.",
-        "outcome": "Erythropoietin resistance index (ERI)."
-      },
-      "inclusion": [
-        "Observational analytical studies published between 2000 and 2025.",
-        "Evaluation of NLR, PLR, or LMR and EPO resistance in hemodialysis."
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43190018/",
-        "doi": "https://doi.org/10.7717/peerj.21950"
-      },
-      "appraisal": {
-        "bottom_line": "Elevated NLR and PLR are significantly associated with higher EPO resistance, though they explain very little of the variance in resistance (R² ~0.03 for NLR and ~0.10 for PLR).",
-        "relevance": "While these ratios are inexpensive and accessible, their incremental value over established markers like CRP remains unproven for clinical decision-making in anemia management.",
-        "caveat": "The included studies were observational with frequent lack of control for key confounders such as iron status and dialysis adequacy; evidence for LMR was insufficient to draw conclusions."
-      }
-    },
-    {
-      "pmid": "43194296",
-      "doi": "10.1080/0886022X.2026.2771635",
-      "journal": "Ren Fail",
-      "date": "2026-12-15",
-      "authors": "Zhang Z, He A, Chen J, Zheng L, Gao W et al.",
-      "title": "Timing matters in corticosteroid minimization after kidney transplantation: a systematic review and network meta-analysis of randomized trials.",
-      "study_type": "Systematic review",
+      "pmid": "43226616",
+      "doi": "10.1056/EVIDoa2600183",
+      "journal": "NEJM Evid",
+      "date": "2026-12-22",
+      "authors": "D'Aragon F, Selzner M, Lamontagne F, Breau R, Masse MH et al.",
+      "title": "Feasibility of a Trial of Tacrolimus in Deceased Kidney Donors.",
+      "study_type": "Randomized controlled trial",
       "topic": "Transplantation",
-      "summary": "A systematic review and network meta-analysis of 49 trial families comparing different timings of corticosteroid minimization in kidney transplant recipients.",
+      "summary": "The CINERGY pilot RCT evaluated the feasibility of administering intravenous tacrolimus (0.02 mg/kg ideal body weight) vs placebo to neurologically deceased donors 4-8 hours prior to organ retrieval across seven Canadian transplant centers. The study failed to meet its primary donor enrollment target (≥80%), enrolling only 19 of 79 eligible donors (24%; 9 tacrolimus, 10 control). The main obstacle was insufficient time to obtain informed consent from intended recipients (40%, n = 32/79). All 59 eligible recipients were enrolled and consented to data collection. One-year outcomes were successfully ascertained (chart review 72.9%, telephone 25.4%, both 1.7%), and no serious adverse events occurred.",
       "pico": {
-        "population": "Adult kidney-only transplant recipients.",
-        "intervention": "Perioperative-only avoidance (day 0-3) or early withdrawal (day 4-14).",
-        "comparison": "Maintenance corticosteroids (beyond day 14).",
-        "outcome": "Biopsy-proven acute rejection (BPAR) at ≤12 months."
+        "population": "Neurologically deceased kidney donors over 18 years of age and their intended transplant recipients",
+        "intervention": "Intravenous tacrolimus (0.02 mg/kg of ideal body weight infused over 4 hours starting 4-8 hours before scheduled organ retrieval)",
+        "comparison": "Placebo infusion",
+        "outcome": "Feasibility metrics: donor enrollment rate (target ≥80%), recipient consent rate for post-transplant data collection (target ≥95%), and 1-year clinical outcome ascertainment rate"
       },
       "inclusion": [
-        "Randomized kidney-transplant trials.",
-        "Adult-focused kidney-only trials."
+        "Neurologically deceased kidney donors over 18 years of age",
+        "Consent obtained from donor substitute decision-maker",
+        "Consent obtained from intended organ recipients"
       ],
       "exclusion": [
         "not specified"
       ],
       "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43194296/",
-        "doi": "https://doi.org/10.1080/0886022X.2026.2771635"
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43226616/",
+        "doi": "https://doi.org/10.1056/EVIDoa2600183"
       },
       "appraisal": {
-        "bottom_line": "Perioperative-only avoidance (0-3 days) was associated with the highest risk of BPAR compared to maintenance (RR 2.40, 95% CrI 1.63-3.53) and early withdrawal (RR 1.57, 95% CrI 1.09-2.35). Early withdrawal (4-14 days) also increased BPAR risk vs maintenance (RR 1.52, 95% CrI 1.06-2.15).",
-        "relevance": "The data suggest that a short 4-14 day course of steroids may be a safer minimization strategy than ultra-early avoidance, balancing rejection risk and metabolic benefits.",
-        "caveat": "The primary BPAR network analysis was limited to only 9 trial families (2,690 participants), and long-term graft survival outcomes were not the primary focus."
+        "bottom_line": "Conducting a full-scale RCT of pre-retrieval donor tacrolimus administration using this protocol is not feasible due to logistical delays in obtaining intended recipient consent prior to organ retrieval.",
+        "relevance": "Highlights critical logistical barriers in executing donor-directed intervention trials intended to reduce delayed graft function or improve post-transplant outcomes.",
+        "caveat": "The trial was terminated early for feasibility failure, so clinical efficacy and safety outcomes of pre-retrieval donor tacrolimus remain unassessed."
       }
     },
     {
-      "pmid": "43206909",
-      "doi": "10.1186/s12902-026-02586-3",
-      "journal": "BMC Endocr Disord",
-      "date": "2026-09-29",
-      "authors": "Ayar Y, Kahveci̇oglu S, Aktas N, Akarsu O, Bilen N",
-      "title": "Cardiorenal effects of SGLT2 inhibitors, GLP-1 receptor agonists, and nonsteroidal mineralocorticoid receptor antagonists in type 2 diabetes: a systematic review and meta-analysis.",
+      "pmid": "43218555",
+      "doi": "10.1186/s40359-026-06005-z",
+      "journal": "BMC Psychol",
+      "date": "2026-11-26",
+      "authors": "He Q, Zhai T, Yu X, Zhao X",
+      "title": "Health-related quality of life in adults with chronic kidney disease with and without diabetes: a systematic review and meta-analysis.",
       "study_type": "Systematic review and meta-analysis",
-      "topic": "Diabetic Kidney Disease",
-      "summary": "A meta-analysis of 23 RCTs evaluating the pooled cardiorenal effects of SGLT2 inhibitors, GLP-1 receptor agonists, and nonsteroidal MRAs in type 2 diabetes.",
+      "topic": "Chronic Kidney Disease",
+      "summary": "A systematic review and meta-analysis of 16 observational/baseline cohorts (n = 9,146) evaluated the association between diabetes and HRQoL in CKD. In maintenance hemodialysis (12 studies, n = 4,042), diabetes was associated with lower Physical Component Summary (PCS; Hedges' g = -0.33, 95% CI -0.50 to -0.16; I² = 62.5%) and Mental Component Summary scores (MCS; Hedges' g = -0.29, 95% CI -0.38 to -0.20; I² = 19.8%). In non-dialysis CKD (4 studies, n = 5,104), diabetes was associated with lower PCS (Hedges' g = -0.43, 95% CI -0.46 to -0.41; I² = 0%), but not MCS (Hedges' g = -0.08, 95% CI -0.18 to 0.03; I² = 5.4%). Evidence certainty was rated very low by GRADE.",
       "pico": {
-        "population": "Adults with type 2 diabetes mellitus (T2DM).",
-        "intervention": "SGLT2 inhibitors, GLP-1 receptor agonists, or nonsteroidal mineralocorticoid receptor antagonists (NSMRAs).",
-        "comparison": "Placebo or standard care.",
-        "outcome": "Renal adverse outcomes and cardiovascular events."
+        "population": "Adults with chronic kidney disease (non-dialysis or maintenance hemodialysis)",
+        "intervention": "Comorbid diabetes mellitus",
+        "comparison": "Absence of diabetes mellitus",
+        "outcome": "Physical Component Summary (PCS) and Mental Component Summary (MCS) health-related quality of life scores"
       },
       "inclusion": [
-        "Randomized controlled trials (2010-2024).",
-        "Adults with T2DM.",
-        "Reporting renal and/or cardiovascular outcomes."
+        "English-language studies comparing validated HRQoL measures between CKD patients with and without diabetes within the same treatment stratum",
+        "Pre-randomisation baseline data for eligible trial cohorts"
       ],
       "exclusion": [
-        "not specified"
+        "Post-randomisation follow-up data from trial cohorts",
+        "Non-English language studies"
       ],
       "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43206909/",
-        "doi": "https://doi.org/10.1186/s12902-026-02586-3"
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43218555/",
+        "doi": "https://doi.org/10.1186/s40359-026-06005-z"
       },
       "appraisal": {
-        "bottom_line": "Treatment with SGLT2i, GLP-1RA, or NSMRAs was associated with significant reductions in renal adverse outcomes (pooled HR 0.72, 95% CI 0.67-0.78) and cardiovascular events (pooled HR 0.85, 95% CI 0.82-0.88).",
-        "relevance": "This study supports the use of these three distinct drug classes as complementary pillars of cardiorenal protection in diabetic kidney disease.",
-        "caveat": "The analysis pools three pharmacologically distinct drug classes into a single effect size, which may obscure important differences in their individual clinical profiles and specific benefits."
+        "bottom_line": "Comorbid diabetes in adults with CKD is associated with lower physical quality of life in both non-dialysis and hemodialysis settings, and lower mental quality of life in hemodialysis.",
+        "relevance": "Emphasizes the heavy functional and quality-of-life burden imparted by diabetes across CKD stages, reinforcing the need for targeted physical and psychological symptom management.",
+        "caveat": "Findings represent unadjusted observational comparisons with very low GRADE certainty, rendering them subject to residual confounding; non-dialysis estimates were limited to only 4 studies."
       }
     },
     {
-      "pmid": "43193901",
-      "doi": "10.1186/s12882-026-05399-7",
+      "pmid": "43224210",
+      "doi": "10.1186/s12882-026-05367-1",
       "journal": "BMC Nephrol",
-      "date": "2026-09-24",
-      "authors": "Chen Y, Yu W, Gao Y, Gao X, Qian J",
-      "title": "APRIL- and BAFF/APRIL-targeted therapies for IgA nephropathy: meta-analysis of placebo-controlled trials.",
-      "study_type": "Meta-analysis",
-      "topic": "Glomerular Disease",
-      "summary": "A meta-analysis of 7 RCTs evaluating the efficacy of APRIL and BAFF/APRIL-targeted therapies in patients with IgA nephropathy.",
+      "date": "2026-09-17",
+      "authors": "Mujahid A, Ibrahim M, Hegazy A, Azar AJ, Otaki F et al.",
+      "title": "Chronic kidney disease prevalence in the Gulf Cooperation Council countries.",
+      "study_type": "Systematic review",
+      "topic": "Epidemiology / Chronic Kidney Disease",
+      "summary": "A systematic review of 6 studies comprising 1,583,856 participants evaluated CKD epidemiology in Gulf Cooperation Council (GCC) countries. Data were identified only for Saudi Arabia (n = 4) and the UAE (n = 2), with no studies meeting criteria from Qatar, Kuwait, Bahrain, or Oman. Reported CKD prevalence ranged widely from 3% to 24%. Identified risk factors included older age, diabetes, hypertension, male sex, and non-GCC nationality.",
       "pico": {
-        "population": "Adults with biopsy-confirmed primary IgA nephropathy (IgAN).",
-        "intervention": "APRIL-targeted or BAFF/APRIL-targeted therapies.",
-        "comparison": "Placebo.",
-        "outcome": "24-hour urinary protein-to-creatinine ratio (UPCR) and eGFR."
+        "population": "General populations in Gulf Cooperation Council (GCC) countries",
+        "intervention": "Not applicable (observational epidemiological assessment)",
+        "comparison": "Not applicable",
+        "outcome": "CKD prevalence and associated risk factors"
       },
       "inclusion": [
-        "Double-blind, parallel-group randomized controlled trials.",
-        "Adults with biopsy-confirmed primary IgAN."
+        "Studies published between 1 January 2000 and 1 November 2025",
+        "Reporting CKD epidemiological data from GCC countries"
       ],
       "exclusion": [
         "not specified"
       ],
       "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43193901/",
-        "doi": "https://doi.org/10.1186/s12882-026-05399-7"
+        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43224210/",
+        "doi": "https://doi.org/10.1186/s12882-026-05367-1"
       },
       "appraisal": {
-        "bottom_line": "Targeted therapies significantly reduced 24-hour UPCR (Ratio of Means 0.52, 95% CI 0.46-0.59) and showed a short-term eGFR benefit (MD 5.68 mL/min/1.73m², 95% CI 3.94-7.41) compared to placebo.",
-        "relevance": "Biologics targeting the APRIL/BAFF pathway show potent anti-proteinuric effects and represent a promising new therapeutic class for IgAN.",
-        "caveat": "The analysis relies heavily on interim phase 2/3 data; long-term eGFR slope data and durable immune safety (given the numerical increase in infections) are not yet established."
-      }
-    },
-    {
-      "pmid": "43209059",
-      "doi": "10.2174/011573403X435389251202053144",
-      "journal": "Curr Cardiol Rev",
-      "date": "2026-01-01",
-      "authors": "Sultanbaeva N, Mukhamedova S, Umarova S, Mullabaeva G",
-      "title": "Clinical Efficacy of SGLT2 Inhibitors in Chronic Heart Failure and Chronic Kidney Disease: A Systematic Review and Meta-analysis.",
-      "study_type": "Systematic review and meta-analysis",
-      "topic": "CKD / Heart Failure",
-      "summary": "A systematic review and meta-analysis of 14 studies (n=27,792) evaluating the cardiorenal effects of empagliflozin in patients with comorbid chronic heart failure and chronic kidney disease.",
-      "pico": {
-        "population": "Patients with both chronic heart failure (CHF) and chronic kidney disease (CKD).",
-        "intervention": "Empagliflozin.",
-        "comparison": "Placebo.",
-        "outcome": "Cardiovascular mortality, hospitalization rates, and CKD progression."
-      },
-      "inclusion": [
-        "Randomized controlled trials comparing empagliflozin with placebo.",
-        "Patients with both CHF and CKD.",
-        "Published between 2010 and 2024."
-      ],
-      "exclusion": [
-        "not specified"
-      ],
-      "links": {
-        "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43209059/",
-        "doi": "https://doi.org/10.2174/011573403X435389251202053144"
-      },
-      "appraisal": {
-        "bottom_line": "Empagliflozin significantly reduced cardiovascular mortality (OR 0.76, 95% CI 0.70-0.82), hospitalization rates (OR 0.74, 95% CI 0.70-0.79), and CKD progression (OR 0.80, 95% CI 0.74-0.87) in patients with CHF and CKD.",
-        "relevance": "Confirms the cardiorenal benefits of empagliflozin specifically in the high-risk population with both heart failure and kidney disease, independent of ejection fraction.",
-        "caveat": "The abstract uses Odds Ratios (OR) for time-to-event outcomes, which may not be the most appropriate measure for these trials, and the specific definition of 'CKD progression' was not provided."
+        "bottom_line": "Available observational data indicate CKD prevalence between 3% and 24% in Saudi Arabia and the UAE, but epidemiological data are entirely absent for 4 of 6 GCC nations.",
+        "relevance": "Underscores a major regional data deficit in the Middle East and highlights the urgent need for standardized KDIGO-compliant registries to address CKD burden.",
+        "caveat": "Included studies relied on single serum creatinine measurements without confirming 3-month persistence, exhibited marked heterogeneity, and represented only 2 of 6 GCC countries."
       }
     }
   ]
